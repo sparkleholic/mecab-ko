@@ -1,0 +1,1 @@
+/usr/bin/c++ "CMakeFiles/mecab-test-gen.dir/mecab-test-gen.cpp.o" -o mecab-test-gen  -Wl,-rpath,/mnt/hdd2/Projects/mecab-ko/legacy/build/src: libmecab.so 

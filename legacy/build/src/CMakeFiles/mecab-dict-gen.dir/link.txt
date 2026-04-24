@@ -1,0 +1,1 @@
+/usr/bin/c++ "CMakeFiles/mecab-dict-gen.dir/mecab-dict-gen.cpp.o" -o mecab-dict-gen  -Wl,-rpath,/mnt/hdd2/Projects/mecab-ko/legacy/build/src: libmecab.so 

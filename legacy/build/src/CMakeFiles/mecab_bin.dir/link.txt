@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/mecab_bin.dir/mecab.cpp.o -o mecab  -Wl,-rpath,/mnt/hdd2/Projects/mecab-ko/legacy/build/src: libmecab.so 

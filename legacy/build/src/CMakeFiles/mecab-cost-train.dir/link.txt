@@ -1,0 +1,1 @@
+/usr/bin/c++ "CMakeFiles/mecab-cost-train.dir/mecab-cost-train.cpp.o" -o mecab-cost-train  -Wl,-rpath,/mnt/hdd2/Projects/mecab-ko/legacy/build/src: libmecab.so 
